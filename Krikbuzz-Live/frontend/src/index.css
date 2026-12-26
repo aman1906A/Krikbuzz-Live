@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #0B1220;
+  --color-surface: #151F30;
+  --color-surface-elevated: #1A273C;
+  --color-border-subtle: rgba(148, 163, 184, 0.14);
+  --color-accent: #00E676;
+  --color-accent-hover: #00C864;
+  --color-info: #38BDF8;
+  --color-danger: #F87171;
+  --color-warning: #FBBF24;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #0B1220;
+  color: #F1F5F9;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+html,
+body {
+  background-color: #0B1220;
+  color: #F1F5F9;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: "Outfit", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for dark match centre */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+
+@keyframes subtle-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-ball-in {
+  animation: subtle-rise 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes pulse-live {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.animate-live-dot {
+  animation: pulse-live 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ball-in,
+  .animate-live-dot {
+    animation: none;
+  }
+}

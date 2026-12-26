@@ -1,0 +1,4789 @@
+{
+  "users": [
+    {
+      "id": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "name": "Test Fan",
+      "email": "smoke_1798186307129@example.com",
+      "passwordHash": "$2b$10$cZ.HfXqDMdjb1cUkXDx5ouMXctOX5Yoj8pAgyNFPIljyRS3v2e79i",
+      "role": "fan",
+      "createdAt": "2026-12-25T08:11:47.303Z"
+    },
+    {
+      "id": "usr_c575a263-0751-41f2-8735-0bf3b8a3d464",
+      "name": "Burst Tester",
+      "email": "burst_1798186342867@example.com",
+      "passwordHash": "$2b$10$1kU0GXmfCdV2D.jqSxTiWe/WsdbhBbkuY0V.vkZ3XgV30dlB5LFeC",
+      "role": "fan",
+      "createdAt": "2026-12-25T08:12:22.985Z"
+    },
+    {
+      "id": "usr_e43ff044-29de-4f86-b03f-9e0dbe7abed0",
+      "name": "QA Auditor",
+      "email": "qa_1798186542727@example.com",
+      "passwordHash": "$2b$10$7SFHWlfuLwNqLd6TPjPLFu640yq2tBn6tWCRcHskUCVRgFKbYFVoC",
+      "role": "fan",
+      "createdAt": "2026-12-25T08:15:42.860Z"
+    },
+    {
+      "id": "usr_a82ea8b3-8622-4afe-b219-5333f2aa713f",
+      "name": "QA Final Fan",
+      "email": "qafinal_1798186668779@example.com",
+      "passwordHash": "$2b$10$Pc.PmQalYQki8ZjKOiNCJuv5DzNWOZB.ejLq//YXUD4Rk4fouR.VG",
+      "role": "fan",
+      "createdAt": "2026-12-25T08:17:48.950Z"
+    }
+  ],
+  "matches": [
+    {
+      "id": "demo",
+      "title": "Mumbai Strikers vs Bengaluru Royals",
+      "series": "Premier T20 Championship · Match 28",
+      "format": "T20",
+      "venue": "Wankhede Arena",
+      "city": "Mumbai",
+      "startTime": "2026-12-25T08:11:36.120Z",
+      "status": "live",
+      "matchNumber": 1,
+      "maxOvers": 20,
+      "teams": [
+        {
+          "code": "MSK",
+          "name": "Mumbai Strikers",
+          "shortName": "Mumbai",
+          "primaryColor": "#1D4ED8",
+          "secondaryColor": "#FBBF24",
+          "players": [
+            "Rohan Sharma",
+            "Ishan Verma",
+            "Surya Kulkarni",
+            "Tilak Nair",
+            "Hardik Deshmukh",
+            "Kunal Pandya",
+            "Tim David",
+            "Arjun Rao",
+            "Jasprit Singh",
+            "Piyush Joshi",
+            "Akash Madhwal"
+          ],
+          "bowlers": [
+            "Jasprit Singh",
+            "Akash Madhwal",
+            "Piyush Joshi",
+            "Hardik Deshmukh",
+            "Arjun Rao"
+          ]
+        },
+        {
+          "code": "BRL",
+          "name": "Bengaluru Royals",
+          "shortName": "Bengaluru",
+          "primaryColor": "#DC2626",
+          "secondaryColor": "#1E293B",
+          "players": [
+            "Virat Menon",
+            "Faf du Plessis",
+            "Rajat Patidar",
+            "Glenn Maxwell",
+            "Dinesh Karthik",
+            "Cameron Green",
+            "Mahipal Lomror",
+            "Mohammed Siraj",
+            "Yash Dayal",
+            "Karn Sharma",
+            "Lockie Ferguson"
+          ],
+          "bowlers": [
+            "Mohammed Siraj",
+            "Lockie Ferguson",
+            "Yash Dayal",
+            "Karn Sharma",
+            "Glenn Maxwell"
+          ]
+        }
+      ],
+      "toss": "Mumbai Strikers won the toss and elected to bat first",
+      "resultText": "Mumbai Strikers posted 264/6. Target for Bengaluru Royals: 265.",
+      "currentInnings": 2,
+      "target": 265,
+      "inningsState": {
+        "1": {
+          "innings": 1,
+          "battingTeam": "MSK",
+          "bowlingTeam": "BRL",
+          "score": 264,
+          "wickets": 6,
+          "legalBalls": 120,
+          "overs": "20.0",
+          "runRate": 13.2,
+          "extras": 24,
+          "batters": [
+            {
+              "name": "Rohan Sharma",
+              "runs": 14,
+              "balls": 10,
+              "fours": 2,
+              "sixes": 0,
+              "strikeRate": 140,
+              "out": true,
+              "dismissal": "st wk b Mohammed Siraj",
+              "battingOrder": 1
+            },
+            {
+              "name": "Ishan Verma",
+              "runs": 82,
+              "balls": 43,
+              "fours": 5,
+              "sixes": 6,
+              "strikeRate": 190.7,
+              "out": true,
+              "dismissal": "st wk b Yash Dayal",
+              "battingOrder": 2
+            },
+            {
+              "name": "Surya Kulkarni",
+              "runs": 22,
+              "balls": 10,
+              "fours": 2,
+              "sixes": 2,
+              "strikeRate": 220,
+              "out": true,
+              "dismissal": "run out (Mahipal Lomror)",
+              "battingOrder": 3
+            },
+            {
+              "name": "Tilak Nair",
+              "runs": 59,
+              "balls": 33,
+              "fours": 6,
+              "sixes": 2,
+              "strikeRate": 178.8,
+              "out": true,
+              "dismissal": "c Mohammed Siraj b Karn Sharma",
+              "battingOrder": 4
+            },
+            {
+              "name": "Hardik Deshmukh",
+              "runs": 10,
+              "balls": 4,
+              "fours": 0,
+              "sixes": 1,
+              "strikeRate": 250,
+              "out": true,
+              "dismissal": "c Yash Dayal b Glenn Maxwell",
+              "battingOrder": 5
+            },
+            {
+              "name": "Kunal Pandya",
+              "runs": 47,
+              "balls": 14,
+              "fours": 6,
+              "sixes": 3,
+              "strikeRate": 335.7,
+              "out": true,
+              "dismissal": "b Glenn Maxwell",
+              "battingOrder": 6
+            },
+            {
+              "name": "Tim David",
+              "runs": 4,
+              "balls": 6,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 66.7,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 7
+            },
+            {
+              "name": "Arjun Rao",
+              "runs": 2,
+              "balls": 2,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 100,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 8
+            }
+          ],
+          "bowlers": [
+            {
+              "name": "Mohammed Siraj",
+              "legalBalls": 30,
+              "overs": "5.0",
+              "maidens": 0,
+              "runs": 71,
+              "wickets": 1,
+              "wides": 1,
+              "noBalls": 2,
+              "economy": 14.2,
+              "currentOverRuns": 0
+            },
+            {
+              "name": "Yash Dayal",
+              "legalBalls": 30,
+              "overs": "5.0",
+              "maidens": 0,
+              "runs": 75,
+              "wickets": 1,
+              "wides": 3,
+              "noBalls": 0,
+              "economy": 15,
+              "currentOverRuns": 0
+            },
+            {
+              "name": "Karn Sharma",
+              "legalBalls": 30,
+              "overs": "5.0",
+              "maidens": 0,
+              "runs": 53,
+              "wickets": 1,
+              "wides": 4,
+              "noBalls": 0,
+              "economy": 10.6,
+              "currentOverRuns": 0
+            },
+            {
+              "name": "Glenn Maxwell",
+              "legalBalls": 30,
+              "overs": "5.0",
+              "maidens": 0,
+              "runs": 65,
+              "wickets": 2,
+              "wides": 2,
+              "noBalls": 0,
+              "economy": 13,
+              "currentOverRuns": 0
+            }
+          ],
+          "striker": "Arjun Rao",
+          "nonStriker": "Tim David",
+          "currentBowler": "Mohammed Siraj",
+          "previousBowler": "Glenn Maxwell",
+          "nextBatterIndex": 8,
+          "partnershipRuns": 3,
+          "partnershipBalls": 3,
+          "overRuns": [
+            13,
+            19,
+            14,
+            13,
+            9,
+            18,
+            6,
+            10,
+            7,
+            17,
+            9,
+            15,
+            19,
+            16,
+            14,
+            15,
+            23,
+            5,
+            10,
+            12
+          ]
+        },
+        "2": {
+          "innings": 2,
+          "battingTeam": "BRL",
+          "bowlingTeam": "MSK",
+          "score": 7,
+          "wickets": 0,
+          "legalBalls": 5,
+          "overs": "0.5",
+          "runRate": 8.4,
+          "extras": 1,
+          "batters": [
+            {
+              "name": "Virat Menon",
+              "runs": 5,
+              "balls": 5,
+              "fours": 1,
+              "sixes": 0,
+              "strikeRate": 100,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 1
+            },
+            {
+              "name": "Faf du Plessis",
+              "runs": 1,
+              "balls": 1,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 100,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 2
+            }
+          ],
+          "bowlers": [
+            {
+              "name": "Jasprit Singh",
+              "legalBalls": 5,
+              "overs": "0.5",
+              "maidens": 0,
+              "runs": 7,
+              "wickets": 0,
+              "wides": 0,
+              "noBalls": 1,
+              "economy": 8.4,
+              "currentOverRuns": 7
+            }
+          ],
+          "striker": "Virat Menon",
+          "nonStriker": "Faf du Plessis",
+          "currentBowler": "Jasprit Singh",
+          "previousBowler": "",
+          "nextBatterIndex": 2,
+          "partnershipRuns": 7,
+          "partnershipBalls": 5,
+          "overRuns": [
+            7
+          ]
+        }
+      },
+      "lastSeq": 138,
+      "inningsSummaries": [
+        {
+          "matchNumber": 1,
+          "innings": 1,
+          "battingTeam": "MSK",
+          "bowlingTeam": "BRL",
+          "score": 264,
+          "wickets": 6,
+          "overs": "20.0",
+          "summary": "MSK finished on 264/6 in 20.0 overs (RR 13.20).",
+          "highlights": [
+            "Ishan Verma led the batting with 82 off 43 balls.",
+            "Glenn Maxwell returned figures of 2/65 in 5.0 overs.",
+            "24 extra runs conceded across 20.0 overs."
+          ],
+          "createdAt": "2026-12-26T12:01:44.090Z"
+        }
+      ],
+      "updatedAt": "2026-12-26T12:02:15.223Z"
+    },
+    {
+      "id": "cks-vs-kkt",
+      "title": "Chennai Kings vs Kolkata Knights",
+      "series": "Premier T20 Championship · Match 29",
+      "format": "T20",
+      "venue": "Marina Ground",
+      "city": "Chennai",
+      "startTime": "2026-12-25T10:11:36.120Z",
+      "status": "upcoming",
+      "matchNumber": 1,
+      "maxOvers": 20,
+      "teams": [
+        {
+          "code": "CKS",
+          "name": "Chennai Kings",
+          "shortName": "Chennai",
+          "primaryColor": "#EAB308",
+          "secondaryColor": "#1E3A8A",
+          "players": [
+            "Ruturaj Gaikwad",
+            "Devon Conway",
+            "Ajinkya Rahane",
+            "Shivam Dube",
+            "Ravindra Jadeja",
+            "MS Dhoni",
+            "Moeen Ali",
+            "Deepak Chahar",
+            "Tushar Deshpande",
+            "Matheesha Pathirana",
+            "Maheesh Theekshana"
+          ],
+          "bowlers": [
+            "Deepak Chahar",
+            "Matheesha Pathirana",
+            "Ravindra Jadeja",
+            "Tushar Deshpande",
+            "Maheesh Theekshana"
+          ]
+        },
+        {
+          "code": "KKT",
+          "name": "Kolkata Knights",
+          "shortName": "Kolkata",
+          "primaryColor": "#7C3AED",
+          "secondaryColor": "#F59E0B",
+          "players": [
+            "Sunil Narine",
+            "Phil Salt",
+            "Shreyas Iyer",
+            "Venkatesh Iyer",
+            "Rinku Singh",
+            "Andre Russell",
+            "Ramandeep Singh",
+            "Mitchell Starc",
+            "Varun Chakravarthy",
+            "Harshit Rana",
+            "Vaibhav Arora"
+          ],
+          "bowlers": [
+            "Mitchell Starc",
+            "Varun Chakravarthy",
+            "Sunil Narine",
+            "Harshit Rana",
+            "Andre Russell"
+          ]
+        }
+      ],
+      "toss": "Toss scheduled 30 min before start",
+      "resultText": "",
+      "currentInnings": 1,
+      "target": null,
+      "inningsState": {
+        "1": {
+          "innings": 1,
+          "battingTeam": "CKS",
+          "bowlingTeam": "KKT",
+          "score": 0,
+          "wickets": 0,
+          "legalBalls": 0,
+          "overs": "0.0",
+          "runRate": 0,
+          "extras": 0,
+          "batters": [
+            {
+              "name": "Ruturaj Gaikwad",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 1
+            },
+            {
+              "name": "Devon Conway",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 2
+            }
+          ],
+          "bowlers": [
+            {
+              "name": "Mitchell Starc",
+              "legalBalls": 0,
+              "overs": "0.0",
+              "maidens": 0,
+              "runs": 0,
+              "wickets": 0,
+              "wides": 0,
+              "noBalls": 0,
+              "economy": 0,
+              "currentOverRuns": 0
+            }
+          ],
+          "striker": "Ruturaj Gaikwad",
+          "nonStriker": "Devon Conway",
+          "currentBowler": "Mitchell Starc",
+          "previousBowler": "",
+          "nextBatterIndex": 2,
+          "partnershipRuns": 0,
+          "partnershipBalls": 0,
+          "overRuns": []
+        },
+        "2": null
+      },
+      "lastSeq": 0,
+      "inningsSummaries": [],
+      "updatedAt": "2026-12-25T08:11:36.121Z"
+    },
+    {
+      "id": "dlt-vs-hyd",
+      "title": "Delhi Titans vs Hyderabad Suns",
+      "series": "Premier T20 Championship · Match 30",
+      "format": "T20",
+      "venue": "Kotla Stadium",
+      "city": "New Delhi",
+      "startTime": "2026-12-26T10:11:36.120Z",
+      "status": "upcoming",
+      "matchNumber": 1,
+      "maxOvers": 20,
+      "teams": [
+        {
+          "code": "DLT",
+          "name": "Delhi Titans",
+          "shortName": "Delhi",
+          "primaryColor": "#0284C7",
+          "secondaryColor": "#E11D48",
+          "players": [
+            "Prithvi Shaw",
+            "David Warner",
+            "Rishabh Pant",
+            "Tristan Stubbs",
+            "Axar Patel",
+            "Abishek Porel",
+            "Jake Fraser",
+            "Kuldeep Yadav",
+            "Khaleel Ahmed",
+            "Anrich Nortje",
+            "Mukesh Kumar"
+          ],
+          "bowlers": [
+            "Anrich Nortje",
+            "Khaleel Ahmed",
+            "Kuldeep Yadav",
+            "Axar Patel",
+            "Mukesh Kumar"
+          ]
+        },
+        {
+          "code": "HYD",
+          "name": "Hyderabad Suns",
+          "shortName": "Hyderabad",
+          "primaryColor": "#EA580C",
+          "secondaryColor": "#0F172A",
+          "players": [
+            "Travis Head",
+            "Abhishek Sharma",
+            "Aiden Markram",
+            "Heinrich Klaasen",
+            "Nitish Reddy",
+            "Shahbaz Ahmed",
+            "Abdul Samad",
+            "Pat Cummins",
+            "Bhuvneshwar Kumar",
+            "T Natarajan",
+            "Mayank Markande"
+          ],
+          "bowlers": [
+            "Pat Cummins",
+            "Bhuvneshwar Kumar",
+            "T Natarajan",
+            "Mayank Markande",
+            "Shahbaz Ahmed"
+          ]
+        }
+      ],
+      "toss": "Toss scheduled 30 min before start",
+      "resultText": "",
+      "currentInnings": 1,
+      "target": null,
+      "inningsState": {
+        "1": {
+          "innings": 1,
+          "battingTeam": "DLT",
+          "bowlingTeam": "HYD",
+          "score": 0,
+          "wickets": 0,
+          "legalBalls": 0,
+          "overs": "0.0",
+          "runRate": 0,
+          "extras": 0,
+          "batters": [
+            {
+              "name": "Prithvi Shaw",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 1
+            },
+            {
+              "name": "David Warner",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 2
+            }
+          ],
+          "bowlers": [
+            {
+              "name": "Pat Cummins",
+              "legalBalls": 0,
+              "overs": "0.0",
+              "maidens": 0,
+              "runs": 0,
+              "wickets": 0,
+              "wides": 0,
+              "noBalls": 0,
+              "economy": 0,
+              "currentOverRuns": 0
+            }
+          ],
+          "striker": "Prithvi Shaw",
+          "nonStriker": "David Warner",
+          "currentBowler": "Pat Cummins",
+          "previousBowler": "",
+          "nextBatterIndex": 2,
+          "partnershipRuns": 0,
+          "partnershipBalls": 0,
+          "overRuns": []
+        },
+        "2": null
+      },
+      "lastSeq": 0,
+      "inningsSummaries": [],
+      "updatedAt": "2026-12-25T08:11:36.121Z"
+    },
+    {
+      "id": "hyd-vs-cks",
+      "title": "Hyderabad Suns vs Chennai Kings",
+      "series": "Premier T20 Championship · Match 27",
+      "format": "T20",
+      "venue": "Uppal Bowl",
+      "city": "Hyderabad",
+      "startTime": "2026-12-24T10:11:36.120Z",
+      "status": "completed",
+      "matchNumber": 1,
+      "maxOvers": 20,
+      "teams": [
+        {
+          "code": "HYD",
+          "name": "Hyderabad Suns",
+          "shortName": "Hyderabad",
+          "primaryColor": "#EA580C",
+          "secondaryColor": "#0F172A",
+          "players": [
+            "Travis Head",
+            "Abhishek Sharma",
+            "Aiden Markram",
+            "Heinrich Klaasen",
+            "Nitish Reddy",
+            "Shahbaz Ahmed",
+            "Abdul Samad",
+            "Pat Cummins",
+            "Bhuvneshwar Kumar",
+            "T Natarajan",
+            "Mayank Markande"
+          ],
+          "bowlers": [
+            "Pat Cummins",
+            "Bhuvneshwar Kumar",
+            "T Natarajan",
+            "Mayank Markande",
+            "Shahbaz Ahmed"
+          ]
+        },
+        {
+          "code": "CKS",
+          "name": "Chennai Kings",
+          "shortName": "Chennai",
+          "primaryColor": "#EAB308",
+          "secondaryColor": "#1E3A8A",
+          "players": [
+            "Ruturaj Gaikwad",
+            "Devon Conway",
+            "Ajinkya Rahane",
+            "Shivam Dube",
+            "Ravindra Jadeja",
+            "MS Dhoni",
+            "Moeen Ali",
+            "Deepak Chahar",
+            "Tushar Deshpande",
+            "Matheesha Pathirana",
+            "Maheesh Theekshana"
+          ],
+          "bowlers": [
+            "Deepak Chahar",
+            "Matheesha Pathirana",
+            "Ravindra Jadeja",
+            "Tushar Deshpande",
+            "Maheesh Theekshana"
+          ]
+        }
+      ],
+      "toss": "Hyderabad Suns won the toss and elected to bat first",
+      "resultText": "Chennai Kings won by 6 wickets (5 balls remaining)",
+      "currentInnings": 2,
+      "target": 187,
+      "inningsState": {
+        "1": {
+          "innings": 1,
+          "battingTeam": "HYD",
+          "bowlingTeam": "CKS",
+          "score": 186,
+          "wickets": 6,
+          "legalBalls": 120,
+          "overs": "20.0",
+          "runRate": 9.3,
+          "extras": 0,
+          "batters": [
+            {
+              "name": "Travis Head",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 1
+            },
+            {
+              "name": "Abhishek Sharma",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 2
+            }
+          ],
+          "bowlers": [
+            {
+              "name": "Deepak Chahar",
+              "legalBalls": 0,
+              "overs": "0.0",
+              "maidens": 0,
+              "runs": 0,
+              "wickets": 0,
+              "wides": 0,
+              "noBalls": 0,
+              "economy": 0,
+              "currentOverRuns": 0
+            }
+          ],
+          "striker": "Travis Head",
+          "nonStriker": "Abhishek Sharma",
+          "currentBowler": "Deepak Chahar",
+          "previousBowler": "",
+          "nextBatterIndex": 2,
+          "partnershipRuns": 0,
+          "partnershipBalls": 0,
+          "overRuns": []
+        },
+        "2": {
+          "innings": 2,
+          "battingTeam": "CKS",
+          "bowlingTeam": "HYD",
+          "score": 189,
+          "wickets": 4,
+          "legalBalls": 115,
+          "overs": "19.1",
+          "runRate": 9.86,
+          "extras": 0,
+          "batters": [
+            {
+              "name": "Ruturaj Gaikwad",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 1
+            },
+            {
+              "name": "Devon Conway",
+              "runs": 0,
+              "balls": 0,
+              "fours": 0,
+              "sixes": 0,
+              "strikeRate": 0,
+              "out": false,
+              "dismissal": "not out",
+              "battingOrder": 2
+            }
+          ],
+          "bowlers": [
+            {
+              "name": "Pat Cummins",
+              "legalBalls": 0,
+              "overs": "0.0",
+              "maidens": 0,
+              "runs": 0,
+              "wickets": 0,
+              "wides": 0,
+              "noBalls": 0,
+              "economy": 0,
+              "currentOverRuns": 0
+            }
+          ],
+          "striker": "Ruturaj Gaikwad",
+          "nonStriker": "Devon Conway",
+          "currentBowler": "Pat Cummins",
+          "previousBowler": "",
+          "nextBatterIndex": 2,
+          "partnershipRuns": 0,
+          "partnershipBalls": 0,
+          "overRuns": []
+        }
+      },
+      "lastSeq": 0,
+      "inningsSummaries": [
+        {
+          "matchNumber": 1,
+          "innings": 1,
+          "battingTeam": "HYD",
+          "bowlingTeam": "CKS",
+          "score": 186,
+          "wickets": 6,
+          "overs": "20.0",
+          "summary": "Hyderabad posted 186/6 riding on aggressive middle-over hitting.",
+          "highlights": [
+            "Strong powerplay momentum set an early foundation.",
+            "Middle overs yielded 58 runs at nearly 10 an over.",
+            "Death bowlers pulled it back with three late wickets."
+          ],
+          "createdAt": "2026-12-24T10:11:36.120Z"
+        }
+      ],
+      "updatedAt": "2026-12-25T08:11:36.121Z"
+    }
+  ],
+  "balls": [
+    {
+      "matchId": "demo",
+      "seq": 1,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 1,
+      "displayOver": "0.1",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 1,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Rohan Sharma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:39.284Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 2,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 2,
+      "displayOver": "0.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 3,
+      "totalWickets": 0,
+      "label": "2",
+      "commentary": "Two runs. Ishan Verma works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:42.084Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 3,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 3,
+      "displayOver": "0.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 3,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Mohammed Siraj keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:44.885Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 4,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 4,
+      "displayOver": "0.4",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 4,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:47.686Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 5,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 5,
+      "displayOver": "0.5",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "noball",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 5,
+      "totalWickets": 0,
+      "label": "nb",
+      "commentary": "No-ball! Mohammed Siraj oversteps, handing over an extra run and a free look next ball.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:50.485Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 6,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 5,
+      "displayOver": "0.5",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 6,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Rohan Sharma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:53.287Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 7,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 6,
+      "displayOver": "0.6",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 4,
+      "runs": 5,
+      "extras": {
+        "type": "noball",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 11,
+      "totalWickets": 0,
+      "label": "5nb",
+      "commentary": "NO-BALL and smashed for 4! Pressure mounts on Mohammed Siraj.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:56.086Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 8,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 1,
+      "ball": 6,
+      "displayOver": "1.0",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 13,
+      "totalWickets": 0,
+      "label": "2",
+      "commentary": "Two runs. Ishan Verma works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:11:58.886Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 9,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "ball": 1,
+      "displayOver": "1.1",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 14,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Rohan Sharma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:01.686Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 10,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "ball": 2,
+      "displayOver": "1.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Yash Dayal",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 18,
+      "totalWickets": 0,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Yash Dayal!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:04.487Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 11,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "ball": 3,
+      "displayOver": "1.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Yash Dayal",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 24,
+      "totalWickets": 0,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Ishan Verma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:07.289Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 12,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "ball": 4,
+      "displayOver": "1.4",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Yash Dayal",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 28,
+      "totalWickets": 0,
+      "label": "4",
+      "commentary": "FOUR! Ishan Verma leans into a crisp cover drive to the boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:10.089Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 13,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "ball": 5,
+      "displayOver": "1.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Yash Dayal",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 32,
+      "totalWickets": 0,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Yash Dayal!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:12.889Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 14,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "ball": 6,
+      "displayOver": "2.0",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Yash Dayal",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 32,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:15.690Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 15,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 1,
+      "displayOver": "2.1",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 33,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Rohan Sharma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:18.491Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 16,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 2,
+      "displayOver": "2.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 34,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:21.292Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 17,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 3,
+      "displayOver": "2.3",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 5,
+      "extras": {
+        "type": "wide",
+        "runs": 5
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 39,
+      "totalWickets": 0,
+      "label": "5wd",
+      "commentary": "Wide ball! Karn Sharma strays down leg and it races away for 5 extras.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:12:24.093Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 18,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 3,
+      "displayOver": "2.3",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 40,
+      "totalWickets": 0,
+      "label": "wd",
+      "commentary": "Wide ball. Karn Sharma drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:14:59.066Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 19,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 3,
+      "displayOver": "2.3",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 44,
+      "totalWickets": 0,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Karn Sharma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:01.866Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 20,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 4,
+      "displayOver": "2.4",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 45,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Rohan Sharma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:04.667Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 21,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 5,
+      "displayOver": "2.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 46,
+      "totalWickets": 0,
+      "label": "wd",
+      "commentary": "Wide ball. Karn Sharma drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:07.468Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 22,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 5,
+      "displayOver": "2.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 46,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Ishan Verma defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:10.269Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 23,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 3,
+      "ball": 6,
+      "displayOver": "3.0",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 46,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:13.071Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 24,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 4,
+      "ball": 1,
+      "displayOver": "3.1",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 50,
+      "totalWickets": 0,
+      "label": "4",
+      "commentary": "FOUR! Rohan Sharma leans into a crisp cover drive to the boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:15.871Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 25,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 4,
+      "ball": 2,
+      "displayOver": "3.2",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 51,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Rohan Sharma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:18.671Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 26,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 4,
+      "ball": 3,
+      "displayOver": "3.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 51,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:21.472Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 27,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 4,
+      "ball": 4,
+      "displayOver": "3.4",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 51,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Glenn Maxwell keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:24.273Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 28,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 4,
+      "ball": 5,
+      "displayOver": "3.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 57,
+      "totalWickets": 0,
+      "label": "6",
+      "commentary": "SIX! Massive strike deep into the stands by Ishan Verma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:27.074Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 29,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 4,
+      "ball": 6,
+      "displayOver": "4.0",
+      "batter": "Ishan Verma",
+      "nonStriker": "Rohan Sharma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 59,
+      "totalWickets": 0,
+      "label": "2",
+      "commentary": "Two runs. Ishan Verma works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:29.875Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 30,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 1,
+      "displayOver": "4.1",
+      "batter": "Rohan Sharma",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": true,
+        "kind": "stumped",
+        "playerOut": "Rohan Sharma",
+        "fielder": "Karn Sharma"
+      },
+      "totalScore": 59,
+      "totalWickets": 1,
+      "label": "W",
+      "commentary": "OUT! Beaten by the turn and the keeper whips off the bails in a flash.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:32.676Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 31,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 2,
+      "displayOver": "4.2",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 60,
+      "totalWickets": 1,
+      "label": "1",
+      "commentary": "One run. Surya Kulkarni nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:35.476Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 32,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 3,
+      "displayOver": "4.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 61,
+      "totalWickets": 1,
+      "label": "wd",
+      "commentary": "Wide ball. Mohammed Siraj drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:38.276Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 33,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 3,
+      "displayOver": "4.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 62,
+      "totalWickets": 1,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:41.077Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 34,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 4,
+      "displayOver": "4.4",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 62,
+      "totalWickets": 1,
+      "label": "0",
+      "commentary": "Dot ball. Surya Kulkarni defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:43.878Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 35,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 5,
+      "displayOver": "4.5",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 62,
+      "totalWickets": 1,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:46.679Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 36,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 5,
+      "ball": 6,
+      "displayOver": "5.0",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 68,
+      "totalWickets": 1,
+      "label": "6",
+      "commentary": "SIX! Surya Kulkarni launches Mohammed Siraj cleanly over long-on!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:49.479Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 37,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 1,
+      "displayOver": "5.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 69,
+      "totalWickets": 1,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:52.280Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 38,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 2,
+      "displayOver": "5.2",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 70,
+      "totalWickets": 1,
+      "label": "1",
+      "commentary": "One run. Surya Kulkarni nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:55.080Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 39,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 3,
+      "displayOver": "5.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 71,
+      "totalWickets": 1,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:15:57.881Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 40,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 4,
+      "displayOver": "5.4",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 75,
+      "totalWickets": 1,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Yash Dayal!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:00.682Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 41,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 5,
+      "displayOver": "5.5",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 81,
+      "totalWickets": 1,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Surya Kulkarni!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:03.482Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 42,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 6,
+      "displayOver": "5.6",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 0,
+      "runs": 5,
+      "extras": {
+        "type": "wide",
+        "runs": 5
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 86,
+      "totalWickets": 1,
+      "label": "5wd",
+      "commentary": "Wide ball! Yash Dayal strays down leg and it races away for 5 extras.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:06.283Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 43,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 6,
+      "ball": 6,
+      "displayOver": "6.0",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 86,
+      "totalWickets": 1,
+      "label": "0",
+      "commentary": "Dot ball. Surya Kulkarni defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:09.083Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 44,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 1,
+      "displayOver": "6.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 86,
+      "totalWickets": 1,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:11.883Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 45,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 2,
+      "displayOver": "6.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 86,
+      "totalWickets": 1,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Karn Sharma keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:14.685Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 46,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 3,
+      "displayOver": "6.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Surya Kulkarni",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 87,
+      "totalWickets": 1,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:17.487Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 47,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 4,
+      "displayOver": "6.4",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 91,
+      "totalWickets": 1,
+      "label": "4",
+      "commentary": "FOUR! Pierced the gap through extra cover for a classic boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:20.287Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 48,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 5,
+      "displayOver": "6.5",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 92,
+      "totalWickets": 1,
+      "label": "wd",
+      "commentary": "Wide ball. Karn Sharma drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:23.087Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 49,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 5,
+      "displayOver": "6.5",
+      "batter": "Surya Kulkarni",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": true,
+        "kind": "run out",
+        "playerOut": "Surya Kulkarni",
+        "fielder": "Mahipal Lomror"
+      },
+      "totalScore": 92,
+      "totalWickets": 2,
+      "label": "W",
+      "commentary": "OUT! Sharp work in the field! Surya Kulkarni is run out after a risky single.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:25.887Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 50,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 7,
+      "ball": 6,
+      "displayOver": "7.0",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 92,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:28.688Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 51,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 8,
+      "ball": 1,
+      "displayOver": "7.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 93,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:31.489Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 52,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 8,
+      "ball": 2,
+      "displayOver": "7.2",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 94,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:34.302Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 53,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 8,
+      "ball": 3,
+      "displayOver": "7.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 95,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:37.103Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 54,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 8,
+      "ball": 4,
+      "displayOver": "7.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 97,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:39.903Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 55,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 8,
+      "ball": 5,
+      "displayOver": "7.5",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 101,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Glenn Maxwell!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:42.704Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 56,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 8,
+      "ball": 6,
+      "displayOver": "8.0",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 102,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:45.505Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 57,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 9,
+      "ball": 1,
+      "displayOver": "8.1",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 102,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Mohammed Siraj keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:48.306Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 58,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 9,
+      "ball": 2,
+      "displayOver": "8.2",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 102,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Tilak Nair defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:51.106Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 59,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 9,
+      "ball": 3,
+      "displayOver": "8.3",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 104,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:53.906Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 60,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 9,
+      "ball": 4,
+      "displayOver": "8.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 105,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:56.707Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 61,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 9,
+      "ball": 5,
+      "displayOver": "8.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 109,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Mohammed Siraj!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:16:59.507Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 62,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 9,
+      "ball": 6,
+      "displayOver": "9.0",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 109,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:02.307Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 63,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 1,
+      "displayOver": "9.1",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 111,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:05.108Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 64,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 2,
+      "displayOver": "9.2",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 115,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Yash Dayal!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:07.907Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 65,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 3,
+      "displayOver": "9.3",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 117,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:10.708Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 66,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 4,
+      "displayOver": "9.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 0,
+      "runs": 5,
+      "extras": {
+        "type": "wide",
+        "runs": 5
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 122,
+      "totalWickets": 2,
+      "label": "5wd",
+      "commentary": "Wide ball! Yash Dayal strays down leg and it races away for 5 extras.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:13.507Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 67,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 4,
+      "displayOver": "9.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 123,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:16.308Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 68,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 5,
+      "displayOver": "9.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 124,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:19.108Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 69,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 6,
+      "displayOver": "9.6",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 125,
+      "totalWickets": 2,
+      "label": "wd",
+      "commentary": "Wide ball. Yash Dayal drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:21.909Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 70,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 10,
+      "ball": 6,
+      "displayOver": "10.0",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 126,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:24.710Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 71,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 11,
+      "ball": 1,
+      "displayOver": "10.1",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 126,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:27.511Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 72,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 11,
+      "ball": 2,
+      "displayOver": "10.2",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 126,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Karn Sharma keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:30.312Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 73,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 11,
+      "ball": 3,
+      "displayOver": "10.3",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 130,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Karn Sharma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:36.917Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 74,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 11,
+      "ball": 4,
+      "displayOver": "10.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 130,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:39.717Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 75,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 11,
+      "ball": 5,
+      "displayOver": "10.5",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 134,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Tilak Nair leans into a crisp cover drive to the boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:42.517Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 76,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 11,
+      "ball": 6,
+      "displayOver": "10.6",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 135,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:45.318Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 77,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 1,
+      "displayOver": "11.1",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 141,
+      "totalWickets": 2,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Tilak Nair!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:48.119Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 78,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 2,
+      "displayOver": "11.2",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 141,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Glenn Maxwell keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:50.921Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 79,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 3,
+      "displayOver": "11.3",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 142,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:53.722Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 80,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 4,
+      "displayOver": "11.4",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 148,
+      "totalWickets": 2,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Ishan Verma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:56.523Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 81,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 5,
+      "displayOver": "11.5",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 148,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Glenn Maxwell keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:17:59.324Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 82,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 6,
+      "displayOver": "11.6",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 149,
+      "totalWickets": 2,
+      "label": "wd",
+      "commentary": "Wide ball. Glenn Maxwell drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:02.126Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 83,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 12,
+      "ball": 6,
+      "displayOver": "11.6",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 150,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:04.927Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 84,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "ball": 1,
+      "displayOver": "12.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 156,
+      "totalWickets": 2,
+      "label": "6",
+      "commentary": "SIX! Ishan Verma launches Mohammed Siraj cleanly over long-on!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:07.727Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 85,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "ball": 2,
+      "displayOver": "12.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 157,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:10.529Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 86,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "ball": 3,
+      "displayOver": "12.3",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 161,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Pierced the gap through extra cover for a classic boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:13.329Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 87,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "ball": 4,
+      "displayOver": "12.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 167,
+      "totalWickets": 2,
+      "label": "6",
+      "commentary": "SIX! Tilak Nair launches Mohammed Siraj cleanly over long-on!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:16.130Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 88,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "ball": 5,
+      "displayOver": "12.5",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 169,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:18.931Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 89,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "ball": 6,
+      "displayOver": "12.6",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 169,
+      "totalWickets": 2,
+      "label": "0",
+      "commentary": "Dot ball. Good change of pace beats the outside edge.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:21.732Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 90,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 14,
+      "ball": 1,
+      "displayOver": "13.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Yash Dayal",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 171,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Ishan Verma works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:24.533Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 91,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 14,
+      "ball": 2,
+      "displayOver": "13.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 172,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:27.334Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 92,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 14,
+      "ball": 3,
+      "displayOver": "13.3",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 176,
+      "totalWickets": 2,
+      "label": "4",
+      "commentary": "FOUR! Pierced the gap through extra cover for a classic boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:30.135Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 93,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 14,
+      "ball": 4,
+      "displayOver": "13.4",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 178,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:32.936Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 94,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 14,
+      "ball": 5,
+      "displayOver": "13.5",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 179,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:35.737Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 95,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 14,
+      "ball": 6,
+      "displayOver": "13.6",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Yash Dayal",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 185,
+      "totalWickets": 2,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Ishan Verma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:38.537Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 96,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 15,
+      "ball": 1,
+      "displayOver": "14.1",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 187,
+      "totalWickets": 2,
+      "label": "2",
+      "commentary": "Two runs. Tilak Nair works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:41.337Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 97,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 15,
+      "ball": 2,
+      "displayOver": "14.2",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 188,
+      "totalWickets": 2,
+      "label": "1",
+      "commentary": "One run. Tilak Nair nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:44.138Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 98,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 15,
+      "ball": 3,
+      "displayOver": "14.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Karn Sharma",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 194,
+      "totalWickets": 2,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Ishan Verma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:46.939Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 99,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 15,
+      "ball": 4,
+      "displayOver": "14.4",
+      "batter": "Ishan Verma",
+      "nonStriker": "Tilak Nair",
+      "bowler": "Karn Sharma",
+      "batRuns": 3,
+      "runs": 3,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 197,
+      "totalWickets": 2,
+      "label": "3",
+      "commentary": "Three runs! Smart placement into the deep gap by Ishan Verma, excellent running between the wickets.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:49.749Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 100,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 15,
+      "ball": 5,
+      "displayOver": "14.5",
+      "batter": "Tilak Nair",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": true,
+        "kind": "caught",
+        "playerOut": "Tilak Nair",
+        "fielder": "Mohammed Siraj"
+      },
+      "totalScore": 197,
+      "totalWickets": 3,
+      "label": "W",
+      "commentary": "OUT! Tilak Nair is caught in the deep off Karn Sharma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:18:57.776Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 101,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 15,
+      "ball": 6,
+      "displayOver": "14.6",
+      "batter": "Hardik Deshmukh",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Karn Sharma",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 199,
+      "totalWickets": 3,
+      "label": "2",
+      "commentary": "Two runs. Hardik Deshmukh works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-25T08:19:00.576Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 102,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 16,
+      "ball": 1,
+      "displayOver": "15.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Hardik Deshmukh",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 199,
+      "totalWickets": 3,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Glenn Maxwell keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:20.062Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 103,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 16,
+      "ball": 2,
+      "displayOver": "15.2",
+      "batter": "Ishan Verma",
+      "nonStriker": "Hardik Deshmukh",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 200,
+      "totalWickets": 3,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:22.861Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 104,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 16,
+      "ball": 3,
+      "displayOver": "15.3",
+      "batter": "Hardik Deshmukh",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 206,
+      "totalWickets": 3,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Hardik Deshmukh!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:25.662Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 105,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 16,
+      "ball": 4,
+      "displayOver": "15.4",
+      "batter": "Hardik Deshmukh",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 208,
+      "totalWickets": 3,
+      "label": "2",
+      "commentary": "Two runs. Hardik Deshmukh works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:28.463Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 106,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 16,
+      "ball": 5,
+      "displayOver": "15.5",
+      "batter": "Hardik Deshmukh",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": true,
+        "kind": "caught",
+        "playerOut": "Hardik Deshmukh",
+        "fielder": "Yash Dayal"
+      },
+      "totalScore": 208,
+      "totalWickets": 4,
+      "label": "W",
+      "commentary": "OUT! Hardik Deshmukh is caught in the deep off Glenn Maxwell!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:31.263Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 107,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 16,
+      "ball": 6,
+      "displayOver": "15.6",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 214,
+      "totalWickets": 4,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Kunal Pandya!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:34.064Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 108,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 17,
+      "ball": 1,
+      "displayOver": "16.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 215,
+      "totalWickets": 4,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:36.866Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 109,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 17,
+      "ball": 2,
+      "displayOver": "16.2",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 219,
+      "totalWickets": 4,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Mohammed Siraj!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:39.667Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 110,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 17,
+      "ball": 3,
+      "displayOver": "16.3",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 223,
+      "totalWickets": 4,
+      "label": "4",
+      "commentary": "FOUR! Pierced the gap through extra cover for a classic boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:42.467Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 111,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 17,
+      "ball": 4,
+      "displayOver": "16.4",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 2,
+      "runs": 2,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 225,
+      "totalWickets": 4,
+      "label": "2",
+      "commentary": "Two runs. Kunal Pandya works it into mid-wicket and rushes back for the brace.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:45.267Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 112,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 17,
+      "ball": 5,
+      "displayOver": "16.5",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 231,
+      "totalWickets": 4,
+      "label": "6",
+      "commentary": "SIX! Massive strike deep into the stands by Kunal Pandya!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:48.068Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 113,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 17,
+      "ball": 6,
+      "displayOver": "16.6",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Mohammed Siraj",
+      "batRuns": 6,
+      "runs": 6,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 237,
+      "totalWickets": 4,
+      "label": "6",
+      "commentary": "SIX! Effortless pickup over deep mid-wicket from Kunal Pandya!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:50.868Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 114,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 18,
+      "ball": 1,
+      "displayOver": "17.1",
+      "batter": "Ishan Verma",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 238,
+      "totalWickets": 4,
+      "label": "1",
+      "commentary": "One run. Ishan Verma nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:53.670Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 115,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 18,
+      "ball": 2,
+      "displayOver": "17.2",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Ishan Verma",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 239,
+      "totalWickets": 4,
+      "label": "1",
+      "commentary": "One run. Kunal Pandya nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:56.471Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 116,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 18,
+      "ball": 3,
+      "displayOver": "17.3",
+      "batter": "Ishan Verma",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Yash Dayal",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": true,
+        "kind": "stumped",
+        "playerOut": "Ishan Verma",
+        "fielder": "Yash Dayal"
+      },
+      "totalScore": 239,
+      "totalWickets": 5,
+      "label": "W",
+      "commentary": "OUT! Beaten by the turn and the keeper whips off the bails in a flash.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:00:59.271Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 117,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 18,
+      "ball": 4,
+      "displayOver": "17.4",
+      "batter": "Tim David",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 240,
+      "totalWickets": 5,
+      "label": "1",
+      "commentary": "One run. Tim David nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:02.074Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 118,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 18,
+      "ball": 5,
+      "displayOver": "17.5",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 241,
+      "totalWickets": 5,
+      "label": "1",
+      "commentary": "One run. Kunal Pandya nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:04.873Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 119,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 18,
+      "ball": 6,
+      "displayOver": "17.6",
+      "batter": "Tim David",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Yash Dayal",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 242,
+      "totalWickets": 5,
+      "label": "1",
+      "commentary": "One run. Tim David nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:07.675Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 120,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 19,
+      "ball": 1,
+      "displayOver": "18.1",
+      "batter": "Tim David",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 242,
+      "totalWickets": 5,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Karn Sharma keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:10.476Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 121,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 19,
+      "ball": 2,
+      "displayOver": "18.2",
+      "batter": "Tim David",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Karn Sharma",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 242,
+      "totalWickets": 5,
+      "label": "0",
+      "commentary": "Dot ball. Tim David defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:13.277Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 122,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 19,
+      "ball": 3,
+      "displayOver": "18.3",
+      "batter": "Tim David",
+      "nonStriker": "Kunal Pandya",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 243,
+      "totalWickets": 5,
+      "label": "1",
+      "commentary": "One run. Tim David nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:16.079Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 123,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 19,
+      "ball": 4,
+      "displayOver": "18.4",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Karn Sharma",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 247,
+      "totalWickets": 5,
+      "label": "4",
+      "commentary": "FOUR! Kunal Pandya leans into a crisp cover drive to the boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:18.879Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 124,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 19,
+      "ball": 5,
+      "displayOver": "18.5",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Karn Sharma",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 251,
+      "totalWickets": 5,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Karn Sharma!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:21.680Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 125,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 19,
+      "ball": 6,
+      "displayOver": "18.6",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Karn Sharma",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 252,
+      "totalWickets": 5,
+      "label": "1",
+      "commentary": "One run. Kunal Pandya nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:24.481Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 126,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 1,
+      "displayOver": "19.1",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 1,
+      "extras": {
+        "type": "wide",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 253,
+      "totalWickets": 5,
+      "label": "wd",
+      "commentary": "Wide ball. Glenn Maxwell drifts outside the line and has to reload.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:27.281Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 127,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 1,
+      "displayOver": "19.1",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 257,
+      "totalWickets": 5,
+      "label": "4",
+      "commentary": "FOUR! Pulled sharply past square leg off Glenn Maxwell!",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:30.083Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 128,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 2,
+      "displayOver": "19.2",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 261,
+      "totalWickets": 5,
+      "label": "4",
+      "commentary": "FOUR! Pierced the gap through extra cover for a classic boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:32.883Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 129,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 3,
+      "displayOver": "19.3",
+      "batter": "Kunal Pandya",
+      "nonStriker": "Tim David",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": true,
+        "kind": "bowled",
+        "playerOut": "Kunal Pandya",
+        "fielder": "Rajat Patidar"
+      },
+      "totalScore": 261,
+      "totalWickets": 6,
+      "label": "W",
+      "commentary": "OUT! Glenn Maxwell shatters the stumps! Kunal Pandya has to walk back.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:35.684Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 130,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 4,
+      "displayOver": "19.4",
+      "batter": "Arjun Rao",
+      "nonStriker": "Tim David",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 262,
+      "totalWickets": 6,
+      "label": "1",
+      "commentary": "One run. Arjun Rao nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:38.486Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 131,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 5,
+      "displayOver": "19.5",
+      "batter": "Tim David",
+      "nonStriker": "Arjun Rao",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 263,
+      "totalWickets": 6,
+      "label": "1",
+      "commentary": "One run. Tim David nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:41.287Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 132,
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 20,
+      "ball": 6,
+      "displayOver": "19.6",
+      "batter": "Arjun Rao",
+      "nonStriker": "Tim David",
+      "bowler": "Glenn Maxwell",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 264,
+      "totalWickets": 6,
+      "label": "1",
+      "commentary": "One run. Arjun Rao nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:44.088Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 133,
+      "matchNumber": 1,
+      "innings": 2,
+      "over": 1,
+      "ball": 1,
+      "displayOver": "0.1",
+      "batter": "Virat Menon",
+      "nonStriker": "Faf du Plessis",
+      "bowler": "Jasprit Singh",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 0,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Virat Menon defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:55.287Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 134,
+      "matchNumber": 1,
+      "innings": 2,
+      "over": 1,
+      "ball": 2,
+      "displayOver": "0.2",
+      "batter": "Virat Menon",
+      "nonStriker": "Faf du Plessis",
+      "bowler": "Jasprit Singh",
+      "batRuns": 1,
+      "runs": 1,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 1,
+      "totalWickets": 0,
+      "label": "1",
+      "commentary": "One run. Virat Menon nudges it off the pads and rotates the strike.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:01:58.090Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 135,
+      "matchNumber": 1,
+      "innings": 2,
+      "over": 1,
+      "ball": 3,
+      "displayOver": "0.3",
+      "batter": "Faf du Plessis",
+      "nonStriker": "Virat Menon",
+      "bowler": "Jasprit Singh",
+      "batRuns": 1,
+      "runs": 2,
+      "extras": {
+        "type": "noball",
+        "runs": 1
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 3,
+      "totalWickets": 0,
+      "label": "2nb",
+      "commentary": "No-ball! Jasprit Singh oversteps, handing over an extra run and a free hit next ball.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:02:00.889Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 136,
+      "matchNumber": 1,
+      "innings": 2,
+      "over": 1,
+      "ball": 3,
+      "displayOver": "0.3",
+      "batter": "Virat Menon",
+      "nonStriker": "Faf du Plessis",
+      "bowler": "Jasprit Singh",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 3,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Virat Menon defends solidly right under the eyes.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:02:09.623Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 137,
+      "matchNumber": 1,
+      "innings": 2,
+      "over": 1,
+      "ball": 4,
+      "displayOver": "0.4",
+      "batter": "Virat Menon",
+      "nonStriker": "Faf du Plessis",
+      "bowler": "Jasprit Singh",
+      "batRuns": 4,
+      "runs": 4,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 7,
+      "totalWickets": 0,
+      "label": "4",
+      "commentary": "FOUR! Pierced the gap through extra cover for a classic boundary.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:02:12.422Z"
+    },
+    {
+      "matchId": "demo",
+      "seq": 138,
+      "matchNumber": 1,
+      "innings": 2,
+      "over": 1,
+      "ball": 5,
+      "displayOver": "0.5",
+      "batter": "Virat Menon",
+      "nonStriker": "Faf du Plessis",
+      "bowler": "Jasprit Singh",
+      "batRuns": 0,
+      "runs": 0,
+      "extras": {
+        "type": "none",
+        "runs": 0
+      },
+      "wicket": {
+        "fallen": false
+      },
+      "totalScore": 7,
+      "totalWickets": 0,
+      "label": "0",
+      "commentary": "Dot ball. Tight line and length from Jasprit Singh keeps the pressure on.",
+      "commentarySource": "fallback",
+      "createdAt": "2026-12-26T12:02:15.223Z"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "pred_caa14bb4-1887-494c-b0c6-0a92b955982d",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "matchId": "demo",
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 2,
+      "bucket": "6-10",
+      "actualRuns": 19,
+      "actualBucket": "11+",
+      "points": 3,
+      "status": "scored",
+      "createdAt": "2026-12-25T08:11:47.448Z"
+    },
+    {
+      "id": "pred_6cc01f56-b72c-44c3-bb42-44561c87c837",
+      "userId": "usr_a82ea8b3-8622-4afe-b219-5333f2aa713f",
+      "userName": "QA Final Fan",
+      "matchId": "demo",
+      "matchNumber": 1,
+      "innings": 1,
+      "over": 13,
+      "bucket": "6-10",
+      "actualRuns": 19,
+      "actualBucket": "11+",
+      "points": 3,
+      "status": "scored",
+      "createdAt": "2026-12-25T08:17:55.739Z"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_f8f3e864-6470-4400-8bc9-318a3e540f35",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great shot number 1!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:11:50.971Z"
+    },
+    {
+      "id": "chat_989e57fb-ee1a-4294-a36f-961b7cd45d4f",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great shot number 2!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:11:54.490Z"
+    },
+    {
+      "id": "chat_89195c06-edbe-4856-b2c3-61646e7bcb3c",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great shot number 3!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:11:57.998Z"
+    },
+    {
+      "id": "chat_2b134a81-dd6b-44c6-93de-fe2a20d171e6",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great shot number 4!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:01.505Z"
+    },
+    {
+      "id": "chat_c49bbe22-a993-4fc0-9ad4-5e041c151dd5",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great shot number 5!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:05.011Z"
+    },
+    {
+      "id": "chat_1ebb9bf6-d30a-4f15-94ca-67ed0d837be2",
+      "userId": "usr_c76f294f-2425-414e-af1b-4074b69a7dee",
+      "userName": "Test Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great shot number 6!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:08.516Z"
+    },
+    {
+      "id": "chat_d0e97333-592a-4879-a1c5-3bd9ec04242c",
+      "userId": "usr_c575a263-0751-41f2-8735-0bf3b8a3d464",
+      "userName": "Burst Tester",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Cheer 1!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:26.506Z"
+    },
+    {
+      "id": "chat_38f05cb9-a1d0-4387-9b4d-8fd12c37b425",
+      "userId": "usr_c575a263-0751-41f2-8735-0bf3b8a3d464",
+      "userName": "Burst Tester",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Cheer 2!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:26.506Z"
+    },
+    {
+      "id": "chat_65d64ca4-3ab4-456a-ad4a-38f6c7d41e45",
+      "userId": "usr_c575a263-0751-41f2-8735-0bf3b8a3d464",
+      "userName": "Burst Tester",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Cheer 3!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:26.511Z"
+    },
+    {
+      "id": "chat_9de64345-3d19-437f-bd2a-d8d8a8f33aee",
+      "userId": "usr_c575a263-0751-41f2-8735-0bf3b8a3d464",
+      "userName": "Burst Tester",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Cheer 5!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:26.514Z"
+    },
+    {
+      "id": "chat_7c0fdb35-2c42-4806-8c49-174794d980a9",
+      "userId": "usr_c575a263-0751-41f2-8735-0bf3b8a3d464",
+      "userName": "Burst Tester",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Cheer 6!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:12:26.514Z"
+    },
+    {
+      "id": "chat_5e27cce3-7653-4815-918e-3b3237f18b1f",
+      "userId": "usr_e43ff044-29de-4f86-b03f-9e0dbe7abed0",
+      "userName": "QA Auditor",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Nobody likes you losers, go cry in a corner and disappear",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:15:46.372Z"
+    },
+    {
+      "id": "chat_29984475-0a64-4ea1-9943-f20e0801954f",
+      "userId": "usr_e43ff044-29de-4f86-b03f-9e0dbe7abed0",
+      "userName": "QA Auditor",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "What a cracking boundary! Loving this chase.",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:15:49.879Z"
+    },
+    {
+      "id": "chat_e2dd9e3b-67cf-43d6-b723-4588cbbb6059",
+      "userId": "usr_a82ea8b3-8622-4afe-b219-5333f2aa713f",
+      "userName": "QA Final Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great bowling 1!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:17:59.267Z"
+    },
+    {
+      "id": "chat_d99d184b-e50c-45d7-86c3-302b32798123",
+      "userId": "usr_a82ea8b3-8622-4afe-b219-5333f2aa713f",
+      "userName": "QA Final Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great bowling 2!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:17:59.274Z"
+    },
+    {
+      "id": "chat_c1e07a8c-3e5f-4091-b16c-9e3023d7e44d",
+      "userId": "usr_a82ea8b3-8622-4afe-b219-5333f2aa713f",
+      "userName": "QA Final Fan",
+      "userRole": "fan",
+      "matchId": "demo",
+      "text": "Great bowling 3!",
+      "moderationStatus": "approved",
+      "createdAt": "2026-12-25T08:17:59.278Z"
+    }
+  ]
+}
